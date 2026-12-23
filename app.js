@@ -16,7 +16,7 @@ const CATALOGO_TAGS = {
     "53:95:CB:F2:32:00:01": { orden: 3, nombre: "Cuarto de maquinas" },
     "53:64:14:F3:32:00:01": { orden: 4, nombre: "Cocineta" },
     "53:DC:B9:F1:32:00:01": { orden: 5, nombre: "Cuarto de maquinas piso 15" },
-    "53:71:A9:F2:32:00:01": { orden: 6, nombre: "Escaleras de emergencia piso 15" },
+    "5A:04:37:B9:07:41:89": { orden: 6, nombre: "Escaleras de emergencia piso 15" },
     "53:34:DB:F2:32:00:01": { orden: 7, nombre: "Escaleras de emergencia piso 13" },
     "53:7F:8F:F2:32:00:01": { orden: 8, nombre: "Escaleras de emergencia piso 11" },
     "53:A8:38:F3:32:00:01": { orden: 9, nombre: "Escaleras de emergencia piso 9" },
