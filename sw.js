@@ -1,4 +1,4 @@
-const CACHE_NAME = 'Ravens Guard NFC-v15';
+const CACHE_NAME = 'Ravens Guard NFC-v16';
 const assets = [
   './',
   './index.html',
