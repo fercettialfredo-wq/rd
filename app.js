@@ -21,7 +21,7 @@ const CATALOGO_TAGS = {
     "53:7F:8F:F2:32:00:01": { orden: 8, nombre: "Escaleras de emergencia piso 11" },
     "53:A8:38:F3:32:00:01": { orden: 9, nombre: "Escaleras de emergencia piso 9" },
     "53:E7:06:F3:32:00:01": { orden: 10, nombre: "Escaleras de emergencia piso 7" },
-    "53:41:F7:F2:32:00:01": { orden: 11, nombre: "Escaleras de emergencia piso 5" },
+    "53:71:A9:F2:32:00:01": { orden: 11, nombre: "Escaleras de emergencia piso 5" },
     "53:3E:2B:F3:32:00:01": { orden: 12, nombre: "Escaleras de emergencia piso 3" },
     "53:F9:EF:F2:32:00:01": { orden: 13, nombre: "Fondo lobby" },
     "53:A5:FF:F2:32:00:01": { orden: 14, nombre: "Principio lobby" },
